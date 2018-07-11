@@ -1,0 +1,1 @@
+Make sure DevGethProcess has a restart() function in addition to start() and stop()
